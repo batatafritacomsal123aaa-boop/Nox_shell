@@ -2,7 +2,7 @@
 
 NOX is a lightweight command-line environment written in Python.
 
-Current version: **0.05**
+Current version: **0.08**
 
 ## What it can do
 
