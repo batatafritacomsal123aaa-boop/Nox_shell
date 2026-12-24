@@ -1,6 +1,8 @@
-build/
-dist/
-*.spec
+gemini_key.txt
 memoria.txt
+.env
+.venv/
 __pycache__/
 *.pyc
+dist/
+build/

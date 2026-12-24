@@ -1,0 +1,76 @@
+NOX Commands (nox-0.08)
+
+SYSTEM
+  version                  Show the current NOX version
+  sysinfo / sys / os       Show hardware and software information
+  whoami                   Show the operating system username
+  time                     Show the current time
+  date                     Show the current date
+  uptime                   Show how long NOX has been running
+  ip                       Show the hostname and local IP address
+
+NAVIGATION
+  cwd                      Show the current directory
+  cd <path>                Change the current directory
+  ls                       List files and directories
+
+FILES
+  touch <file>             Create a new file
+  cat <file>               Display file contents
+  write <file>             Replace a file's contents with text you enter
+  append <file>            Add text to the end of a file
+  rm <file>                Delete a file
+  mkdir <directory>        Create a directory
+  open <path>              Open a file or path with the system's default application
+
+TEXT
+  echo <text>              Print text
+  upper <text>             Convert text to uppercase
+  lower <text>             Convert text to lowercase
+  length <text>            Show text length and repeat the text
+  reverse <text>           Reverse text
+
+VARIABLES
+  set <name> <value>       Create or change a shell variable
+  get <name>               Display a variable's value
+  vars                     List shell variables
+  Use $name in supported text commands to read a variable
+
+NOX
+  nexus [name]             Show or change the NOX username
+  color [color]            Show available colors or change the text color
+  title <title>            Change the terminal title
+  history                  Show commands entered in this session
+  run <program>            Run an external program
+  clear                    Clear the terminal
+  sleep <seconds>          Pause NOX for a specified time
+  exit                     Exit Nox
+
+OTHER
+  ping                     Test NOX responsiveness
+  stopwatch                Measure elapsed time with a precise timer
+  web <url>                Open a website in the default browser
+  ai                       Enter NOX AI mode (Gemini powered)
+  calc <expression>        Calculate a mathematical expression safely
+  cc                       Compile a C source file with GCC
+  crun <file>              Run an existing compiled .exe file
+  hash <text>              Generate a SHA-256 hash of a text
+  scan <ip>                Scan basic ports (21, 22, 80, 443) on an IP/host
+  b64 <text>               Encode text to Base64 (or use 'b64 -d <text>' to decode)
+
+EXAMPLES
+  cd Desktop
+  color brightgreen
+  run notepad
+  open notes.txt
+  web google.com
+  set language Python
+  get language
+  echo $language
+  calc 5+8*2
+  cc
+  stopwatch
+  ai
+  hash senha123
+  scan 127.0.0.1
+  b64 ola mundo
