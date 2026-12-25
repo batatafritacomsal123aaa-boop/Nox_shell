@@ -5,7 +5,7 @@ def shell_panic(mensagem):
     print('\033[0m', end='')
 import sys
 
-comandos = ['version', 'help', 'exit', 'clear', 'ping', 'time', 'uptime', 'sysinfo', 'sys', 'os', 'echo', 'upper', 'lower', 'sleep', 'length', 'reverse', 'whoami', 'nexus', 'cwd', 'cd', 'ls', 'mkdir', 'color', 'touch', 'cat', 'write', 'append', 'rm', 'title', 'date', 'history', 'ip', 'stopwatch', 'web', 'ai', 'calc', 'set', 'get', 'run', 'vars', 'cc', 'open', 'hash', 'scan', 'anti', 'emsi', 'fetch', 'qr', 'qrcode', 'boot', 'pendrive']
+comandos = ['version', 'help', 'exit', 'clear', 'ping', 'time', 'uptime', 'sysinfo', 'sys', 'os', 'echo', 'upper', 'lower', 'sleep', 'length', 'reverse', 'whoami', 'nexus', 'cwd', 'cd', 'ls', 'mkdir', 'color', 'touch', 'cat', 'write', 'append', 'rm', 'title', 'date', 'history', 'ip', 'stopwatch', 'web', 'ai', 'calc', 'set', 'get', 'run', 'vars', 'cc', 'open', 'hash', 'scan', 'anti', 'emsi', 'fetch', 'noxfetch', 'qr', 'qrcode', 'boot', 'pendrive']
 cores = [
     'black', 'red', 'green', 'yellow', 'blue', 'magenta', 'cyan', 'white',
     'gray', 'brightred', 'brightgreen', 'brightyellow', 'brightblue',
@@ -44,8 +44,6 @@ sinfo5 = platform.python_version()
 sinfo6 = socket.gethostname()
 sinfo7 = os.cpu_count()
 sinfo8 = shutil.disk_usage('.')
-total_bytes = sinfo8.total
-total_gb = total_bytes / (1024 ** 3)
 sinfo9 = sys.executable
 
 if getattr(sys, 'frozen', False):
@@ -137,7 +135,7 @@ while True:
     comando = partes[0].lower()
     match comando:
         case 'version':
-            print(' Nox V: 0.08')
+            print(' Nox V: 1')
         case 'help':
             try:
                 print('\033[96m', end='')
@@ -517,7 +515,9 @@ Note: The free version is for non-commercial use only.
             else:
                 print("unknown input:")
                 print("Try to be more obvious")
-        case 'fetch':
+        case 'noxfetch' | 'fetch':
+            total_bytes = sinfo8.total
+            total_gb = total_bytes / (1024 ** 3)
             if len(partes) > 1:
                 sistema = partes[1].strip().lower()
                 if sistema in ('real', 'my', ''):
