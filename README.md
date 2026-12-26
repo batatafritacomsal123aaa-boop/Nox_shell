@@ -10,9 +10,12 @@
 
 ## 📸 Preview
 
-<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/55809edb-de81-4875-a7de-82347734da1f" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/d198cc74-2afc-493e-96bc-b6e369a49335" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/43e617f0-f196-41c9-881c-982658863701" />
 
-this image is a preview of the version 1.4
+
+
+this image is a preview of the version 1.4 (rm command, ls, cd and touch already exists)
 
 
 ## ⚠️ Important warnings ⚠️
