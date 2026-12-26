@@ -12,10 +12,10 @@
 
 <img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/d198cc74-2afc-493e-96bc-b6e369a49335" />
 <img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/43e617f0-f196-41c9-881c-982658863701" />
+<img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/c61ee920-2db6-4e71-8d82-e198bf898371" />
 
 
-
-this image is a preview of the version 1.4 (rm command, ls, cd and touch already exists)
+this images are a preview of the version 1.4 (rm command, ls, cd, anim and touch already exists)
 Please ignore the .doc files
 
 
