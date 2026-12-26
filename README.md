@@ -17,28 +17,31 @@ this image is a preview of the version 1.4
 
 ---
 
-## ✨ What is Nox?
+## What is Nox?
 
 Nox is not just another terminal. It was built to be a **command-line Swiss Army knife**, with tools ranging from file manipulation to terminal animations and C code compilation.
 
-### 🖥️ System & Files
+### System & Files
 File and directory navigation and manipulation, system information, local network details, command history, and username/title customization.
 
-### 🧠 Utilities & Productivity
+### Utilities & Productivity
 Calculator, internal variables, text manipulation, SHA-256 hashing, Base64, quick translation, and a password generator and strength checker.
 
-### 🎨 Visual & Fun
+### Visual & Fun
 System ASCII art (Windows, Linux, macOS), terminal animations, and color customization.
 
-### 🛠️ Advanced & Networking
+### Advanced & Networking
 C code compilation and execution, external program execution, OS-aware package installation, local port scanning, QR code generation, URL opening, update checking, and security/USB utilities.
 
 ---
+## About Me
 
-## 🚀 Installation
+Hi! I'm **Lucas**, a amateur open-source developer from **Brazil**
+
+## Installation
 
 ### Requirements
-- Python 3.10 or higher
+- Python 3.10 or higher (Or download the .exe for windows)
 - Dependencies: `psutil`, `requests`, `qrcode`
 
 ### Step by step
