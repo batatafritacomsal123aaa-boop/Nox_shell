@@ -15,6 +15,14 @@
 this image is a preview of the version 1.4
 
 
+## ⚠️ Important warnings ⚠️
+
+- The `pendrive` / `boot` command erases ALL data on a USB drive of YOUR choice, but it will not format your hard drive; only `removable` devices are listed.
+- Compilation/execution editing commands or other commands are Windows-oriented and may not work on Linux/macOS (I intend to adapt it and get it working on Linux and macOS in the future).
+- The port scanner is restricted to `127.0.0.1` / `localhost` for safety.
+- Some commands require an internet connection.
+- Any bug who causes data loss it is/was not on purpose, so if it happens, I’m sorry
+
 ---
 
 ## What is Nox?
