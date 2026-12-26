@@ -48,12 +48,20 @@ Hi! I'm **Lucas**, a amateur open-source developer from **Brazil**
 
 ## Installation
 
+### Option 1: Download the executable (Windows)
+1. Go to the [Releases](../../releases) page.
+2. Download the latest `.exe` file.
+3. Run it — no Python installation required.
+
+
 ### Requirements
-- Python 3.10 or higher (Or download the .exe for windows)
+- Python 3.10 or higher
 - Dependencies: `psutil`, `requests`, `qrcode`
 
-### Step by step
-
+### Option 2: Step by step
+### Requirements
+- Python 3.10 or higher
+- Dependencies: `psutil`, `requests`, `qrcode`
 ```bash
 git clone https://github.com/batatafritacomsal123aaa-boop/Nox_shell.git
 cd Nox_shell
