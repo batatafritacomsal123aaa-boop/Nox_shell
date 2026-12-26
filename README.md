@@ -16,7 +16,7 @@
 
 
 this images are a preview of the version 1.4 (rm command, ls, cd, anim and touch already exists)
-Please ignore the .doc files
+Please ignore the .docx files
 
 
 ## ⚠️ Important warnings ⚠️
