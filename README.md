@@ -16,6 +16,7 @@
 
 
 this image is a preview of the version 1.4 (rm command, ls, cd and touch already exists)
+Please ignore the .doc files
 
 
 ## ⚠️ Important warnings ⚠️
