@@ -68,6 +68,6 @@ Hi! I'm **Lucas**, a amateur open-source developer from **Brazil**
 - Dependencies: `psutil`, `requests`, `qrcode`
 ```bash
 git clone https://github.com/batatafritacomsal123aaa-boop/Nox_shell.git
-cd Nox_shell
+cd Nox_shell/1.2
 pip install psutil requests qrcode
-python Nox1.4.py
+python Nox1.2.py
