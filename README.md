@@ -11,6 +11,7 @@
 ## 📸 Preview
 
 <img width="979" height="512" alt="image" src="https://github.com/user-attachments/assets/55809edb-de81-4875-a7de-82347734da1f" />
+this image is a preview of the version 1.4
 
 
 ---
